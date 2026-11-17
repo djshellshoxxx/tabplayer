@@ -59,6 +59,7 @@ int main()
         { "Tuning: 4 string bass", "G|--0--|\nD|-----|\nA|-----|\nE|--0--|", 4, 43, 28 },
         { "Tuning: 5 string bass", "G|--0--|\nD|-----|\nA|-----|\nE|-----|\nB|--0--|", 5, 43, 23 },
         { "Tuning: 5 string high c bass", "C|--0--|\nG|-----|\nD|-----|\nA|-----|\nE|--0--|", 5, 48, 28 },
+        { "Tuning: 5-string Bass E A D G C", "C|--0--|\nG|-----|\nD|-----|\nA|-----|\nE|--0--|", 5, 48, 28 },
         { "Tuning: 6 string bass", "C|--0--|\nG|-----|\nD|-----|\nA|-----|\nE|-----|\nB|--0--|", 6, 48, 23 },
         { "Tuning: drop d bass", "G|--0--|\nD|-----|\nA|-----|\nD|--0--|", 4, 43, 26 },
         { "Tuning: BEAD bass", "D|--0--|\nA|-----|\nE|-----|\nB|--0--|", 4, 38, 23 }

@@ -135,7 +135,8 @@ namespace
             name = "6-string Bass B E A D G C";
             return { 48, 43, 38, 33, 28, 23 };
         }
-        if (lower.contains ("high c bass") || lower.contains ("high-c bass"))
+        if (lower.contains ("high c bass") || lower.contains ("high-c bass")
+            || lower.contains ("5-string bass e a d g c"))
         {
             name = "5-string Bass E A D G C";
             return { 48, 43, 38, 33, 28 };
