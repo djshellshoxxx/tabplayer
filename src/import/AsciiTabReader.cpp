@@ -227,6 +227,7 @@ namespace
             // Keep specific matches ahead of the generic "bass" entry.
             { "6 string bass",    6, { 48, 43, 38, 33, 28, 23 } },
             { "6-string bass",    6, { 48, 43, 38, 33, 28, 23 } },
+            { "5-string bass e a d g c", 5, { 48, 43, 38, 33, 28 } },
             { "five string high c bass", 5, { 48, 43, 38, 33, 28 } },
             { "5 string high c bass", 5, { 48, 43, 38, 33, 28 } },
             { "5-string high c bass", 5, { 48, 43, 38, 33, 28 } },
