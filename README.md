@@ -1,5 +1,11 @@
 # TabPlayer
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 TabPlayer is an independent tablature-to-MIDI performance engine for musicians. It imports tablature, builds a timed performance timeline, displays the score, and is intended to drive external software instruments through MIDI. It is **not** a guitar synthesizer or a Luthier edition.
 
 ## Development status
