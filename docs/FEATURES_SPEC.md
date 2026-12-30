@@ -25,4 +25,4 @@ Companion to `ENGINEERING_SPEC.md`. Maps each requirement to a module, an accept
 - Audio-thread hardening: the timeline is published with `std::atomic_load` of a `shared_ptr` (spec 16); retirement can still free memory on the audio thread.
 
 ## Release
-Tags `v*` trigger `.github/workflows/ci.yml`: Linux, Windows and macOS (universal) build, test, package (`shared/ci/package.py`) and publish a GitHub Release with `SHA256SUMS.txt`. Binaries are unsigned; macOS needs right-click Open, Windows shows SmartScreen.
+Tags `v*`, or a manual `workflow_dispatch` with `release_tag`, trigger `.github/workflows/ci.yml`: Linux, Windows and macOS (universal) build, test, package (`shared/ci/package.py`) and publish a prerelease GitHub Release with `SHA256SUMS.txt`. Binaries are unsigned; macOS needs right-click Open, Windows shows SmartScreen.

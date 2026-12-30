@@ -105,7 +105,7 @@ Minimum event types:
 - program/preset request metadata
 - transport marker
 
-Phase 1 bootstrap emits note on/off events. Every tab string receives its own MIDI channel where possible so later pitch/technique expression can remain independent between strings.
+The current compiler emits note on/off, pitch bend, CC, program change and keyswitch events (`src/playback/TechniqueCompiler.h`). Every tab string receives its own MIDI channel where possible so later pitch/technique expression can remain independent between strings.
 
 Ordering rule at an identical timestamp:
 1. note-offs
@@ -351,7 +351,7 @@ Repeated starts/stops must not leave hanging notes.
 
 Primary:
 - Windows VST3
-- macOS VST3/AU after macOS CI is added
+- macOS VST3 (macOS CI runs in `.github/workflows/ci.yml`; AU is not built)
 - Linux VST3 for development/compatible hosts
 
 Standalone:
@@ -481,5 +481,5 @@ The first implementation includes:
 8. Add structured Guitar Pro/MusicXML import adapters.
 9. Add project format/state migrations.
 10. Add embedded instrument hosting.
-11. Add pluginval and multi-platform CI.
+11. Add pluginval and DAW smoke tests (build and test CI already runs on Linux, Windows and macOS).
 12. Performance hardening: retire atomic shared_ptr from process path and verify zero allocations.
